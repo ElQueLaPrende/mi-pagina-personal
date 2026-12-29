@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mi portafolio | Davis Rojas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Davis Rojas</h1>
+        <p>Mi página personal y portafolio web</p>
+    </header>
+
+    <!-- MENU DE NAVEGACION -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#sobremi">Sobre mí</a>
+        <a href="#conocimientos">Conocimientos</a>
+        <a href="#metas">Metas</a>
+        <a href="#contacto">Contacto</a>
+
+        <button id="temaBtn" type="button">
+            Modo oscuro
+        </button>
+    </nav>
+
+    <!-- PRESENTACION -->
+    <section class="inicio" id="inicio">
+
+        <div class="presentacion">
+
+            <div class="texto-inicio">
+                <p class="subtitulo">BIENVENIDO A MI PORTAFOLIO</p>
+
+                <h1>¡Hola! Soy <span>Davis Rojas</span></h1>
+
+                <h2>Estudiante de tecnología y programación</h2>
+
+                <p>
+                    Me gusta aprender cosas nuevas, descubrir
+                    cómo funciona la tecnología y desarrollar
+                    mis conocimientos en informática.
+                </p>
+
+                <a href="#sobremi" class="boton">
+                    Conoce más sobre mí
+                </a>
+            </div>
+
+            <div class="foto">
+                <img src="img/perfil.jpg"
+                    alt="Fotografía personal de Davis Rojas">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- RELOJ Y FECHA -->
+    <section class="reloj">
+        <h2>Mi espacio digital</h2>
+        <p id="fecha">Cargando fecha...</p>
+        <h3 id="hora">00:00:00</h3>
+    </section>
+
+    <!-- SOBRE MI -->
+    <section class="sobre-mi" id="sobremi">
+
+        <h2>Sobre mí</h2>
+
+        <p>
+            Mi nombre es Davis Sayid Rojas Molina.
+            Soy estudiante y una persona que busca superarse
+            y aprender cosas nuevas cada día.
+
+            Me interesa mucho la tecnología, la informática
+            y el mundo de la programación.
+
+            Me gusta investigar, practicar y descubrir nuevas
+            herramientas que me ayuden a desarrollar mis
+            conocimientos y habilidades.
+        </p>
+
+    </section>
+
+    <!-- CONOCIMIENTOS -->
+    <section class="conocimientos" id="conocimientos">
+
+        <h2>Mis conocimientos tecnológicos</h2>
+
+        <p>
+            Estas son algunas de las tecnologías con las que
+            he trabajado y que continúo aprendiendo.
+        </p>
+
+        <div class="lista-conocimientos">
+
+            <div class="conocimiento">
+                <h3>HTML</h3>
+                <div class="barra">
+                    <div class="progreso html"></div>
+                </div>
+            </div>
+
+            <div class="conocimiento">
+                <h3>CSS</h3>
+                <div class="barra">
+                    <div class="progreso css"></div>
+                </div>
+            </div>
+
+            <div class="conocimiento">
+                <h3>JavaScript</h3>
+                <div class="barra">
+                    <div class="progreso javascript"></div>
+                </div>
+            </div>
+
+            <div class="conocimiento">
+                <h3>C#</h3>
+                <div class="barra">
+                    <div class="progreso csharp"></div>
+                </div>
+            </div>
+
+            <div class="conocimiento">
+                <h3>SQL</h3>
+                <div class="barra">
+                    <div class="progreso sql"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="nota">
+            Actualmente sigo practicando para mejorar mis habilidades.
+        </p>
+
+    </section>
+
+   
+      
+        <div class="galeria">
+
+
+        </div>
+
+    </section>
+
+    <!-- METAS -->
+    <section class="metas" id="metas">
+
+        <h2>Mis metas y objetivos</h2>
+
+        <p>
+            Una de mis principales metas es seguir preparándome
+            en el área de tecnología, aprender nuevos lenguajes
+            de programación y adquirir experiencia.
+
+            Quiero desarrollar mis propios proyectos,
+            mejorar mis habilidades y convertirme en un
+            profesional preparado para enfrentar nuevos retos.
+        </p>
+
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto">
+
+        <h2>Contacto</h2>
+
+        <p>
+            Gracias por visitar mi página personal.
+            Puedes dejarme un mensaje.
+        </p>
+
+        <form id="formulario">
+
+            <input type="text" id="nombre"
+                placeholder="Tu nombre" required>
+
+            <input type="email" id="correo"
+                placeholder="Tu correo electrónico" required>
+
+            <textarea id="mensaje"
+                placeholder="Escribe tu mensaje"
+                rows="5" required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+
+        </form>
+
+        <p id="respuesta"></p>
+
+
+    </section>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <p>© 2026 Davis Rojas</p>
+        <p>Aprendiendo, practicando y creciendo cada día.</p>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
